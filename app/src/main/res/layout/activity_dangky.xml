@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tvDangKy113"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Đăng ký"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:layout_marginTop="32dp"
+        android:layout_marginLeft="120dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        />
+
+    <TextView
+        android:id="@+id/tvHoten113"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Họ và tên:"
+        android:textStyle="bold"
+        android:layout_marginTop="25dp"
+        app:layout_constraintTop_toBottomOf="@+id/tvDangKy113"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <EditText
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toEndOf="@+id/tvHoten113"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/tvHoten113"
+        app:layout_constraintBottom_toBottomOf="@id/tvHoten113"
+/>
+    <TextView
+        android:id="@+id/tvEmail113"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Email:"
+        android:textStyle="bold"
+        android:layout_marginTop="45dp"
+        app:layout_constraintTop_toBottomOf="@id/tvHoten113"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <EditText
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toEndOf="@id/tvEmail113"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tvEmail113"
+        app:layout_constraintBottom_toBottomOf="@id/tvEmail113"
+        android:layout_marginStart="24dp"/>
+
+    <TextView
+        android:id="@+id/tvMatkhau113"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mật khẩu:"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/tvEmail113"
+        android:layout_marginTop="45dp"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <EditText
+        android:id="@+id/edMatkhau113"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+
+        app:layout_constraintStart_toEndOf="@id/tvMatkhau113"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tvMatkhau113"
+        app:layout_constraintBottom_toBottomOf="@id/tvMatkhau113"/>
+
+    <CheckBox
+        android:id="@+id/cbDieuKhoan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Đồng ý điều khoản"
+        android:textSize="12sp"
+        app:layout_constraintTop_toBottomOf="@id/edMatkhau113"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="2dp"
+        android:layout_marginLeft="190dp"
+         />
+
+    <Button
+        android:id="@+id/btnDangky113"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dăng Ký"
+        app:layout_constraintTop_toBottomOf="@+id/cbDieuKhoan"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
